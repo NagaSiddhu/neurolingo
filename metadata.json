@@ -1,0 +1,6 @@
+{
+  "name": "NeuroLingo",
+  "description": "Uncertainty-aware semantic-belief firewall and translator for AI-to-AI communication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

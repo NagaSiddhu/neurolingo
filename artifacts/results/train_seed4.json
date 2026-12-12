@@ -1,0 +1,290 @@
+{
+  "seed": 4,
+  "bestEpoch": 31,
+  "bestValAcc": 0.996,
+  "testLoss": 0.007638351057414595,
+  "testAcc": 0.9958,
+  "history": [
+    {
+      "epoch": 1,
+      "trainLoss": 0.29376952780790827,
+      "trainAcc": 0.926875,
+      "valLoss": 0.07278439241859175,
+      "valAcc": 0.9872
+    },
+    {
+      "epoch": 2,
+      "trainLoss": 0.05314964905336757,
+      "trainAcc": 0.989625,
+      "valLoss": 0.03949269543649495,
+      "valAcc": 0.99
+    },
+    {
+      "epoch": 3,
+      "trainLoss": 0.03362543520609846,
+      "trainAcc": 0.9905,
+      "valLoss": 0.028003410744822217,
+      "valAcc": 0.9904
+    },
+    {
+      "epoch": 4,
+      "trainLoss": 0.025547431104398215,
+      "trainAcc": 0.990925,
+      "valLoss": 0.025554934135212558,
+      "valAcc": 0.9898
+    },
+    {
+      "epoch": 5,
+      "trainLoss": 0.021181188728284433,
+      "trainAcc": 0.991875,
+      "valLoss": 0.02169453758616191,
+      "valAcc": 0.9904
+    },
+    {
+      "epoch": 6,
+      "trainLoss": 0.018915364020170043,
+      "trainAcc": 0.9914,
+      "valLoss": 0.02059946143452121,
+      "valAcc": 0.9904
+    },
+    {
+      "epoch": 7,
+      "trainLoss": 0.01776206324935067,
+      "trainAcc": 0.991625,
+      "valLoss": 0.0208259168701358,
+      "valAcc": 0.9906
+    },
+    {
+      "epoch": 8,
+      "trainLoss": 0.016715186091813803,
+      "trainAcc": 0.991525,
+      "valLoss": 0.01787048423609207,
+      "valAcc": 0.9894
+    },
+    {
+      "epoch": 9,
+      "trainLoss": 0.015440731776167374,
+      "trainAcc": 0.99215,
+      "valLoss": 0.016838983982177255,
+      "valAcc": 0.991
+    },
+    {
+      "epoch": 10,
+      "trainLoss": 0.014881945224738496,
+      "trainAcc": 0.993,
+      "valLoss": 0.016516796064371092,
+      "valAcc": 0.9914
+    },
+    {
+      "epoch": 11,
+      "trainLoss": 0.014396980828042883,
+      "trainAcc": 0.993025,
+      "valLoss": 0.015784026070092643,
+      "valAcc": 0.9912
+    },
+    {
+      "epoch": 12,
+      "trainLoss": 0.013761400805017495,
+      "trainAcc": 0.99305,
+      "valLoss": 0.014017321839473204,
+      "valAcc": 0.9934
+    },
+    {
+      "epoch": 13,
+      "trainLoss": 0.013073947653649316,
+      "trainAcc": 0.9936,
+      "valLoss": 0.014205750174922349,
+      "valAcc": 0.9934
+    },
+    {
+      "epoch": 14,
+      "trainLoss": 0.012531613066156608,
+      "trainAcc": 0.993625,
+      "valLoss": 0.012639892191802966,
+      "valAcc": 0.9942
+    },
+    {
+      "epoch": 15,
+      "trainLoss": 0.011933231900057708,
+      "trainAcc": 0.99395,
+      "valLoss": 0.011978907517491788,
+      "valAcc": 0.9936
+    },
+    {
+      "epoch": 16,
+      "trainLoss": 0.011301945647413556,
+      "trainAcc": 0.994225,
+      "valLoss": 0.011921876019572205,
+      "valAcc": 0.9934
+    },
+    {
+      "epoch": 17,
+      "trainLoss": 0.010621638384035065,
+      "trainAcc": 0.99505,
+      "valLoss": 0.011065492927830083,
+      "valAcc": 0.9952
+    },
+    {
+      "epoch": 18,
+      "trainLoss": 0.010159186224391362,
+      "trainAcc": 0.99495,
+      "valLoss": 0.010589817636912807,
+      "valAcc": 0.9942
+    },
+    {
+      "epoch": 19,
+      "trainLoss": 0.009847658762125447,
+      "trainAcc": 0.995175,
+      "valLoss": 0.012322157102967798,
+      "valAcc": 0.9942
+    },
+    {
+      "epoch": 20,
+      "trainLoss": 0.009833680924714717,
+      "trainAcc": 0.994825,
+      "valLoss": 0.010137888077563016,
+      "valAcc": 0.9946
+    },
+    {
+      "epoch": 21,
+      "trainLoss": 0.00949830031095938,
+      "trainAcc": 0.995175,
+      "valLoss": 0.009966748160778346,
+      "valAcc": 0.995
+    },
+    {
+      "epoch": 22,
+      "trainLoss": 0.009233826990519552,
+      "trainAcc": 0.99535,
+      "valLoss": 0.009512476671277002,
+      "valAcc": 0.9954
+    },
+    {
+      "epoch": 23,
+      "trainLoss": 0.0091321827626306,
+      "trainAcc": 0.995075,
+      "valLoss": 0.00992469963225768,
+      "valAcc": 0.9946
+    },
+    {
+      "epoch": 24,
+      "trainLoss": 0.008998589530882657,
+      "trainAcc": 0.99525,
+      "valLoss": 0.010528301629884385,
+      "valAcc": 0.995
+    },
+    {
+      "epoch": 25,
+      "trainLoss": 0.009201248405725065,
+      "trainAcc": 0.9951,
+      "valLoss": 0.009861901076704512,
+      "valAcc": 0.9948
+    },
+    {
+      "epoch": 26,
+      "trainLoss": 0.008509949372006243,
+      "trainAcc": 0.995775,
+      "valLoss": 0.012511248472373922,
+      "valAcc": 0.9946
+    },
+    {
+      "epoch": 27,
+      "trainLoss": 0.008933916154891114,
+      "trainAcc": 0.995325,
+      "valLoss": 0.009536237541763318,
+      "valAcc": 0.9956
+    },
+    {
+      "epoch": 28,
+      "trainLoss": 0.008860809729341746,
+      "trainAcc": 0.995725,
+      "valLoss": 0.009068965869380455,
+      "valAcc": 0.995
+    },
+    {
+      "epoch": 29,
+      "trainLoss": 0.008887483896536633,
+      "trainAcc": 0.995325,
+      "valLoss": 0.009391567332733173,
+      "valAcc": 0.9948
+    },
+    {
+      "epoch": 30,
+      "trainLoss": 0.0086375666964753,
+      "trainAcc": 0.99565,
+      "valLoss": 0.010008969357392788,
+      "valAcc": 0.9954
+    },
+    {
+      "epoch": 31,
+      "trainLoss": 0.00850058013609907,
+      "trainAcc": 0.995575,
+      "valLoss": 0.00930403457196953,
+      "valAcc": 0.996
+    },
+    {
+      "epoch": 32,
+      "trainLoss": 0.008793990076317105,
+      "trainAcc": 0.995175,
+      "valLoss": 0.011823566891961287,
+      "valAcc": 0.9944
+    },
+    {
+      "epoch": 33,
+      "trainLoss": 0.008960295615557869,
+      "trainAcc": 0.995625,
+      "valLoss": 0.008950916547330564,
+      "valAcc": 0.995
+    },
+    {
+      "epoch": 34,
+      "trainLoss": 0.008730424141861062,
+      "trainAcc": 0.995575,
+      "valLoss": 0.0102315516380458,
+      "valAcc": 0.995
+    },
+    {
+      "epoch": 35,
+      "trainLoss": 0.008265533508646426,
+      "trainAcc": 0.995725,
+      "valLoss": 0.009104206752817066,
+      "valAcc": 0.9952
+    },
+    {
+      "epoch": 36,
+      "trainLoss": 0.008670558795785994,
+      "trainAcc": 0.9957,
+      "valLoss": 0.008930424362967265,
+      "valAcc": 0.9948
+    },
+    {
+      "epoch": 37,
+      "trainLoss": 0.00851637142344947,
+      "trainAcc": 0.99545,
+      "valLoss": 0.009380960000787347,
+      "valAcc": 0.9954
+    },
+    {
+      "epoch": 38,
+      "trainLoss": 0.00835089366663451,
+      "trainAcc": 0.99575,
+      "valLoss": 0.011192334607015051,
+      "valAcc": 0.9946
+    },
+    {
+      "epoch": 39,
+      "trainLoss": 0.008584738764593987,
+      "trainAcc": 0.995375,
+      "valLoss": 0.00921052493040713,
+      "valAcc": 0.996
+    },
+    {
+      "epoch": 40,
+      "trainLoss": 0.008461348360826562,
+      "trainAcc": 0.995425,
+      "valLoss": 0.008657069946329976,
+      "valAcc": 0.9954
+    }
+  ],
+  "checkpointPath": "/app/applet/artifacts/checkpoints/agents_seed4.json"
+}

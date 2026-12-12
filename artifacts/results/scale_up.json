@@ -1,0 +1,20 @@
+{
+  "experiment": "scale_up",
+  "results": [
+    {
+      "k_candidates": 4,
+      "comm_accuracy": 0.9943199999999999,
+      "kl_translation_accuracy": 1
+    },
+    {
+      "k_candidates": 8,
+      "comm_accuracy": 0.9904,
+      "kl_translation_accuracy": 1
+    },
+    {
+      "k_candidates": 16,
+      "comm_accuracy": 0.9788,
+      "kl_translation_accuracy": 0.9996
+    }
+  ]
+}

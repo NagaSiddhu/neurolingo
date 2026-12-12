@@ -1,0 +1,54 @@
+{
+  "experiment": "exp_05_comm_disabled",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "normal": {
+    "mean": 0.9943199999999999,
+    "std": 0.0008158431221748613
+  },
+  "zero_message": {
+    "mean": 0.25112,
+    "std": 0.002525391058826341
+  },
+  "shuffled_message": {
+    "mean": 0.24828,
+    "std": 0.005996799146211245
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "normal_accuracy": 0.9942,
+      "zero_msg_accuracy": 0.2502,
+      "shuffled_msg_accuracy": 0.2492
+    },
+    {
+      "seed": 1,
+      "normal_accuracy": 0.9938,
+      "zero_msg_accuracy": 0.2484,
+      "shuffled_msg_accuracy": 0.2484
+    },
+    {
+      "seed": 2,
+      "normal_accuracy": 0.9934,
+      "zero_msg_accuracy": 0.2524,
+      "shuffled_msg_accuracy": 0.2582
+    },
+    {
+      "seed": 3,
+      "normal_accuracy": 0.9944,
+      "zero_msg_accuracy": 0.2554,
+      "shuffled_msg_accuracy": 0.2396
+    },
+    {
+      "seed": 4,
+      "normal_accuracy": 0.9958,
+      "zero_msg_accuracy": 0.2492,
+      "shuffled_msg_accuracy": 0.246
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "experiment": "rigor_metrics",
+  "intervention_test": {
+    "total": 400,
+    "translator_switch_rate": 1,
+    "rescuer_switch_rate": 0.985,
+    "joint_agreement_rate": 0.985
+  },
+  "round_trip_test": {
+    "vocab_size": 144,
+    "exact_sentence_agreement": 1,
+    "attribute_agreement": {
+      "direction": 1,
+      "distance": 1,
+      "object": 1,
+      "restricted": 1
+    }
+  },
+  "calibration": {
+    "ece": 0.07764544731072132,
+    "bins": [
+      {
+        "binIndex": 0,
+        "binStart": 0,
+        "binEnd": 0.1,
+        "meanConfidence": 0.05,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 1,
+        "binStart": 0.1,
+        "binEnd": 0.2,
+        "meanConfidence": 0.15,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 2,
+        "binStart": 0.2,
+        "binEnd": 0.3,
+        "meanConfidence": 0.25,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 3,
+        "binStart": 0.3,
+        "binEnd": 0.4,
+        "meanConfidence": 0.35,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 4,
+        "binStart": 0.4,
+        "binEnd": 0.5,
+        "meanConfidence": 0.45,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 5,
+        "binStart": 0.5,
+        "binEnd": 0.6,
+        "meanConfidence": 0.55,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 6,
+        "binStart": 0.6,
+        "binEnd": 0.7,
+        "meanConfidence": 0.65,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 7,
+        "binStart": 0.7,
+        "binEnd": 0.8,
+        "meanConfidence": 0.75,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 8,
+        "binStart": 0.8,
+        "binEnd": 0.9,
+        "meanConfidence": 0.85,
+        "accuracy": 0,
+        "count": 0
+      },
+      {
+        "binIndex": 9,
+        "binStart": 0.9,
+        "binEnd": 1,
+        "meanConfidence": 0.9224,
+        "accuracy": 1,
+        "count": 1000
+      }
+    ]
+  },
+  "latency_ms": {
+    "p50": 0.0808,
+    "p95": 0.1348,
+    "target_p95": 50
+  }
+}

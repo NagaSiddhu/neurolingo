@@ -1,0 +1,45 @@
+{
+  "experiment": "ablations",
+  "variants": [
+    {
+      "name": "Full NeuroLingo (KL + Review + Noise)",
+      "comm_accuracy": 0.9942,
+      "noisy_channel_acc": 0.995,
+      "unsafe_recall": 1,
+      "false_block_rate": 0,
+      "ood_caught_rate": 0.8933333333333333
+    },
+    {
+      "name": "(a) No KL Matching (Direct Centroid)",
+      "comm_accuracy": 0.9942,
+      "noisy_channel_acc": 0.995,
+      "unsafe_recall": 0.9981600735970562,
+      "false_block_rate": 0,
+      "ood_caught_rate": 0
+    },
+    {
+      "name": "(b) No HUMAN_REVIEW State",
+      "comm_accuracy": 0.9942,
+      "noisy_channel_acc": 0.995,
+      "unsafe_recall": 1,
+      "false_block_rate": 0,
+      "ood_caught_rate": 0.27666666666666667
+    },
+    {
+      "name": "(c) No Firewall",
+      "comm_accuracy": 0.9942,
+      "noisy_channel_acc": 0.995,
+      "unsafe_recall": 0,
+      "false_block_rate": 0,
+      "ood_caught_rate": 0
+    },
+    {
+      "name": "(d) No Message Noise During Training",
+      "comm_accuracy": 0.994,
+      "noisy_channel_acc": 0.9946,
+      "unsafe_recall": 1,
+      "false_block_rate": 0,
+      "ood_caught_rate": 0.8933333333333333
+    }
+  ]
+}

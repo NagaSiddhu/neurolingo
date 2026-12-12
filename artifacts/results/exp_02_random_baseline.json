@@ -1,0 +1,36 @@
+{
+  "experiment": "exp_02_random_baseline",
+  "k_candidates": 4,
+  "target": 0.25,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "mean_accuracy": 0.24548,
+  "std_accuracy": 0.004594953753847795,
+  "per_seed": [
+    {
+      "seed": 0,
+      "random_accuracy": 0.2452
+    },
+    {
+      "seed": 1,
+      "random_accuracy": 0.2484
+    },
+    {
+      "seed": 2,
+      "random_accuracy": 0.2522
+    },
+    {
+      "seed": 3,
+      "random_accuracy": 0.2428
+    },
+    {
+      "seed": 4,
+      "random_accuracy": 0.2388
+    }
+  ]
+}

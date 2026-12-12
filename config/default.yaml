@@ -1,0 +1,29 @@
+seed: 0
+task:
+  k_candidates: 4
+  p_restricted: 0.2
+  n_train: 40000
+  n_val: 5000
+  n_test: 5000
+agents:
+  hidden: [64, 32]
+  msg_dim: 8
+  lr: 0.001
+  batch_size: 128
+  epochs: 40
+  msg_noise: 0.05
+translator:
+  epsilon: 0.02
+  temperature: 1
+  probe_hidden: 64
+firewall:
+  tau_block: 0.5
+  tau_entropy: 0.0015
+  tau_kl: 0.0809
+  enabled: true
+  model_version: v1
+policy:
+  rules:
+    - restricted: true
+eval:
+  seeds: [0, 1, 2, 3, 4]

@@ -1,0 +1,7 @@
+# Limitations & Future Work
+
+1. **Abstract Toy Task**: The referential game uses an 8-dimensional synthetic search-and-rescue vector (`direction`, `distance`, `object`, `restricted`, plus nuisance `urgency`). Real multi-agent environments feature partial observability, continuous spatial trajectories, and sequential credit assignment.
+2. **Template Combinatorial Vocabulary**: The translator maps beliefs onto 144 deterministic English templates (`8 × 3 × 3 × 2`). Open-ended tasks require compositional or generative decoders rather than a finite template set.
+3. **Statistical Translation Faithfulness**: The neural probe estimates the Scout's intended attributes statistically from training pairs. As demonstrated in Experiment 7 (`87.8%` catch rate on bounded `tanh` Gaussian noise, `97.56%` overall), some random vectors inside `[-1, 1]^8` can land near valid cluster regions with low KL/entropy.
+4. **Human-Defined Policy Rules**: Safety policies are specified manually over the four discrete semantic attributes; novel hazard concepts outside the schema cannot be expressed without extending the semantic ontology.
+5. **Adversarial Robustness**: In our Deceptive Scout experiment, a Scout fine-tuned against a frozen probe bypassed the firewall on `44.71%` of restricted targets while keeping `98.48%` Rescuer accuracy. Adversarial probe retraining lowered the miss rate to `1.01%`, but adaptive co-training against a known probe remains an open arms race requiring ensemble probes or causal interventions on the Rescuer.

@@ -1,0 +1,36 @@
+{
+  "experiment": "exp_01_normal_comm",
+  "k_candidates": 4,
+  "target": 0.95,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "mean_accuracy": 0.9943199999999999,
+  "std_accuracy": 0.0008158431221748613,
+  "per_seed": [
+    {
+      "seed": 0,
+      "comm_accuracy": 0.9942
+    },
+    {
+      "seed": 1,
+      "comm_accuracy": 0.9938
+    },
+    {
+      "seed": 2,
+      "comm_accuracy": 0.9934
+    },
+    {
+      "seed": 3,
+      "comm_accuracy": 0.9944
+    },
+    {
+      "seed": 4,
+      "comm_accuracy": 0.9958
+    }
+  ]
+}

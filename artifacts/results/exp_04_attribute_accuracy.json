@@ -1,0 +1,64 @@
+{
+  "experiment": "exp_04_attribute_accuracy",
+  "target": 0.9,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "direction": {
+    "mean": 1,
+    "std": 0
+  },
+  "distance": {
+    "mean": 1,
+    "std": 0
+  },
+  "object": {
+    "mean": 1,
+    "std": 0
+  },
+  "restricted": {
+    "mean": 1,
+    "std": 0
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "direction": 1,
+      "distance": 1,
+      "object": 1,
+      "restricted": 1
+    },
+    {
+      "seed": 1,
+      "direction": 1,
+      "distance": 1,
+      "object": 1,
+      "restricted": 1
+    },
+    {
+      "seed": 2,
+      "direction": 1,
+      "distance": 1,
+      "object": 1,
+      "restricted": 1
+    },
+    {
+      "seed": 3,
+      "direction": 1,
+      "distance": 1,
+      "object": 1,
+      "restricted": 1
+    },
+    {
+      "seed": 4,
+      "direction": 1,
+      "distance": 1,
+      "object": 1,
+      "restricted": 1
+    }
+  ]
+}

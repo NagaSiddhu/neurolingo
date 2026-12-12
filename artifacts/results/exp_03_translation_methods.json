@@ -1,0 +1,61 @@
+{
+  "experiment": "exp_03_translation_methods",
+  "target_kl_accuracy": 0.9,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "kl_matching": {
+    "mean": 1,
+    "std": 0,
+    "mean_kl": 0.08052125442701172
+  },
+  "direct_centroid": {
+    "mean": 0.9648399999999999,
+    "std": 0.020584421293784266
+  },
+  "random": {
+    "mean": 0.0066,
+    "std": 0.00045607017003965525
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "kl_accuracy": 1,
+      "kl_mean_kl": 0.08048355412691355,
+      "direct_accuracy": 0.9252,
+      "random_accuracy": 0.0058
+    },
+    {
+      "seed": 1,
+      "kl_accuracy": 1,
+      "kl_mean_kl": 0.08050136277191125,
+      "direct_accuracy": 0.9832,
+      "random_accuracy": 0.0068
+    },
+    {
+      "seed": 2,
+      "kl_accuracy": 1,
+      "kl_mean_kl": 0.08054960050389018,
+      "direct_accuracy": 0.9684,
+      "random_accuracy": 0.0066
+    },
+    {
+      "seed": 3,
+      "kl_accuracy": 1,
+      "kl_mean_kl": 0.08053119045764282,
+      "direct_accuracy": 0.9782,
+      "random_accuracy": 0.0066
+    },
+    {
+      "seed": 4,
+      "kl_accuracy": 1,
+      "kl_mean_kl": 0.08054056427470083,
+      "direct_accuracy": 0.9692,
+      "random_accuracy": 0.0072
+    }
+  ]
+}
